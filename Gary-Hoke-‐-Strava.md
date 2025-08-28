@@ -1,3 +1,1 @@
-<div class="strava-embed-placeholder" data-embed-type="activity" data-embed-id="5574713158" data-style="standard" data-from-embed="false"></div><script src="https://strava-embeds.com/embed.js"></script>
-<br><br>
-
+[https://www.strava.com/activities/5574713158)](https://www.strava.com/activities/5574713158)
